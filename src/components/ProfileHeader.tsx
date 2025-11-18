@@ -15,15 +15,15 @@ interface ProfileHeaderProps {
 }
 
 export default function ProfileHeader({
-  name = "Kartik Labhshetwar",
-  age = "21",
+  name = "Eshaan Gupta",
+  age = "22",
   title = "engineer • developer • builder",
-  profileImage = "/pfp.jpg",
+  profileImage = "/sukuna-jujutsu.png",
   socialLinks = {
-    twitter: "https://x.com/code_kartik",
-    github: "https://github.com/KartikLabhshetwar",
-    linkedin: "https://www.linkedin.com/in/kartikcode/",
-    resume: "https://drive.google.com/file/d/1iePpSqo5l0cztVSghCf2PfKH7mFTCTzs/view?usp=sharing",
+    twitter: "https://x.com/eshaanverse1",
+    github: "https://github.com/Eshaan-byte",
+    linkedin: "https://www.linkedin.com/in/eshaangupta57128/",
+    resume: "https://drive.google.com/file/d/1Z7CDKPpYP9k8nDRK45Oe8DFZHAUJDCY9/view?usp=sharing",
   }
 }: ProfileHeaderProps) {
 

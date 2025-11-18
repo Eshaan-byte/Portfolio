@@ -28,19 +28,19 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://kartik017.vercel.app'),
-  title: 'Kartik Labhshetwar',
+  metadataBase: new URL('https://eshaangupta.vercel.app'),
+  title: 'Eshaan Gupta',
   description: 'I build products that solve real problems. Available for new opportunities.',
   openGraph: {
-    url: 'https://kartik017.vercel.app/',
-    siteName: 'Kartik Labhshetwar Portfolio',
+    url: 'https://eshaangupta.vercel.app/',
+    siteName: 'Eshaan Gupta Portfolio',
     locale: 'en_US',
     type: 'website',
     images: [{
       url: '/open-graph.png',
       width: 1200,
       height: 630,
-      alt: 'Kartik Labhshetwar - Portfolio'
+      alt: 'Eshaan Gupta - Portfolio'
     }],
   },
 };

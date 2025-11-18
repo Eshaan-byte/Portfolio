@@ -2,7 +2,6 @@
 import { FaLinkedin, FaXTwitter, FaGithub, FaPaperclip } from "react-icons/fa6";
 import { IoMdMail } from "react-icons/io";
 import { Tooltip } from "./ui/tooltip-card";
-import Image from "next/image";
 
 interface ReachoutProps {
   title?: string
@@ -20,11 +19,11 @@ export default function Reachout({
   title = "Let's connect",
   subtitle = "Find me on these platforms",
   socialLinks = {
-    twitter: "https://x.com/code_kartik",
-    github: "https://github.com/KartikLabhshetwar",
-    linkedin: "https://www.linkedin.com/in/kartikcode/",
-    resume: "https://drive.google.com/file/d/1iePpSqo5l0cztVSghCf2PfKH7mFTCTzs/view?usp=sharing",
-    mail: "mailto:kartik.labhshetwar@gmail.com"
+    twitter: "https://x.com/eshaanverse1",
+    github: "https://github.com/Eshaan-byte",
+    linkedin: "https://www.linkedin.com/in/eshaangupta57128/",
+    resume: "https://drive.google.com/file/d/1Z7CDKPpYP9k8nDRK45Oe8DFZHAUJDCY9/view?usp=sharing",
+    mail: "mailto:eshaangupta@gmail.com"
   }
 }: ReachoutProps) {
   return (
@@ -41,16 +40,7 @@ export default function Reachout({
         
         <div className="flex justify-center sm:justify-start space-x-6 sm:space-x-0 sm:grid sm:grid-cols-2 lg:flex lg:justify-start sm:gap-4 lg:gap-6 lg:space-x-0">
           {socialLinks.github && (
-            <Tooltip content={
-                <Image
-                  width={3024}
-                  height={1720}
-                  src="/github.png"
-                  alt="GitHub"
-                  className="rounded-sm max-w-full h-auto"
-                  unoptimized
-                />
-            }>
+            <Tooltip content="@Eshaan-byte">
               <a 
                 className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent" 
                 href={socialLinks.github} 
@@ -72,16 +62,7 @@ export default function Reachout({
           )}
           
           {socialLinks.twitter && (
-            <Tooltip content={
-                <Image
-                  width={1206}
-                  height={1220}
-                  src="/twitter.png"
-                  alt="Twitter"
-                  className="rounded-sm max-w-full h-auto"
-                  unoptimized
-                />
-            }>
+            <Tooltip content="@eshaanverse1">
               <a 
                 className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent" 
                 href={socialLinks.twitter} 
@@ -103,16 +84,7 @@ export default function Reachout({
           )}
           
           {socialLinks.linkedin && (
-            <Tooltip content={
-                <Image
-                  width={1596}
-                  height={1108}
-                  src="/linkedin.png"
-                  alt="LinkedIn"
-                  className="rounded-sm max-w-full h-auto"
-                  unoptimized
-                />
-            }>
+            <Tooltip content="Eshaan Gupta">
               <a 
                 className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent" 
                 href={socialLinks.linkedin} 
@@ -134,7 +106,7 @@ export default function Reachout({
           )}
 
           {socialLinks.mail && (
-            <Tooltip content="kartik.labhshetwar@gmail.com">
+            <Tooltip content="eshaangupta@gmail.com">
               <a 
                 className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent" 
                 href={socialLinks.mail} 
@@ -156,16 +128,7 @@ export default function Reachout({
           )}
           
           {socialLinks.resume && (
-            <Tooltip content={
-                <Image
-                  width={1076}
-                  height={1394}
-                  src="/resume.png"
-                  alt="Resume"
-                  className="rounded-sm max-w-full h-auto"
-                  unoptimized
-                />
-            }>
+            <Tooltip content="View Resume">
               <a 
                 className="flex items-center justify-center sm:justify-start space-x-0 sm:space-x-3 hover:opacity-80 transition-all duration-200 group p-3 sm:px-3 sm:py-3 lg:p-0 rounded-full sm:rounded-lg bg-gray-100/80 dark:bg-[hsl(0,3%,6.5%)] sm:bg-gray-50/50 sm:dark:bg-gray-800/30 lg:bg-transparent lg:dark:bg-transparent border border-gray-200/60 dark:border-gray-700/60 sm:border-gray-200/50 sm:dark:border-gray-700/50 lg:border-none hover:bg-gray-200/80 dark:hover:bg-gray-700/70 sm:hover:bg-gray-100/50 sm:dark:hover:bg-gray-700/40 lg:hover:bg-transparent lg:dark:hover:bg-transparent flex-shrink-0 touch-manipulation" 
                 href={socialLinks.resume} 
@@ -192,7 +155,7 @@ export default function Reachout({
           <div className="flex flex-col space-y-2 sm:space-y-3 lg:flex-row lg:justify-between lg:items-center lg:space-y-0 text-center sm:text-left">
             <div className="flex flex-col sm:flex-row sm:items-center sm:space-x-4 space-y-1 sm:space-y-0 order-2 sm:order-1">
               <div className="text-md dark:text-white/40 text-black/40">
-                © {new Date().getFullYear()} Kartik Labhshetwar.
+                © {new Date().getFullYear()} Eshaan Gupta.
               </div>
             </div>
           </div>

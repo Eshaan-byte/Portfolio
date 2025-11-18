@@ -34,7 +34,7 @@ const getVideoSource = (videoId: string) => {
     case 'satya-check':
       return satyaCheckVideo;
     case 'fleethq':
-      return fleethq; 
+      return fleethq;
     case 'rebatr-short':
       return rebatr;
     case 'lazycommit-video':
@@ -52,6 +52,13 @@ const getVideoSource = (videoId: string) => {
     default:
       return null;
   }
+};
+
+// Extract YouTube video ID from URL
+const getYouTubeEmbedUrl = (url: string): string | null => {
+  const regExp = /^.*((youtu.be\/)|(v\/)|(\/u\/\w\/)|(embed\/)|(watch\?))\??v?=?([^#&?]*).*/;
+  const match = url.match(regExp);
+  return (match && match[7].length === 11) ? `https://www.youtube.com/embed/${match[7]}` : null;
 };
 
 export const ProjectCard = ({ project, isDetailed = false }: ProjectCardProps) => {
@@ -124,7 +131,17 @@ export const ProjectCard = ({ project, isDetailed = false }: ProjectCardProps) =
 
       {/* Media Section - Fixed Container */}
       <div className="mb-6 sm:mb-8">
-        {project.video && getVideoSource(project.video) ? (
+        {project.liveLink && getYouTubeEmbedUrl(project.liveLink) ? (
+          <div className="w-full aspect-video rounded-lg overflow-hidden">
+            <iframe
+              src={getYouTubeEmbedUrl(project.liveLink)!}
+              title={project.title}
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="w-full h-full"
+            />
+          </div>
+        ) : project.video && getVideoSource(project.video) ? (
           <div className="w-full aspect-video rounded-lg overflow-hidden">
             <Video
               src={getVideoSource(project.video)!}
@@ -139,7 +156,7 @@ export const ProjectCard = ({ project, isDetailed = false }: ProjectCardProps) =
           </div>
         ) : project.image && (
           <div className="w-full aspect-video relative rounded-lg overflow-hidden">
-            <Image 
+            <Image
               src={project.image}
               alt={project.title}
               fill

@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   }
   
   return {
-    title: `${blog.title} | Kartik Labhshetwar`,
+    title: `${blog.title} | Eshaan Gupta`,
     description: blog.description || blog.title,
     openGraph: {
       title: blog.title,

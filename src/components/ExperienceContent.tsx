@@ -15,12 +15,28 @@ interface ExperienceItem {
 export default function ExperienceContent() {
   const experiences: ExperienceItem[] = [
     {
-      company: "Turbo ML",
-      position: "Software Engineering Intern (AI)",
-      duration: "April 2025 – July 2025",
-      description: "Developed and deployed cutting-edge solutions, including multi-select preferences, browser-based video recording, and API integrations like WhatsApp/email reminders. Optimized workflows with autosave features and real-time scraping, leveraging Next.js, Supabase, and Cloudflare workers.",
-      href: "https://turboml.com/",
-      logoUrl: "/turboml.jpg",
+      company: "QoraNet",
+      position: "Blockchain Developer",
+      duration: "Jun 2025 – Present",
+      description: "Building decentralized applications with Rust & Solidity. Designing and testing smart contracts while optimizing backend scalability for blockchain solutions.",
+      href: "https://qoranet.com/",
+      logoUrl: "/qoranet_logo.jpeg",
+    },
+    {
+      company: "Hacktoberfest 2025",
+      position: "Open Source Contributor",
+      duration: "Oct 2025",
+      description: "Contributed to various open source projects during Hacktoberfest 2025, making meaningful pull requests and collaborating with the global developer community.",
+      href: "https://hacktoberfest.com/",
+      logoUrl: "/hacktoberfest.png",
+    },
+    {
+      company: "AUSBiz Consultancy",
+      position: "Full Stack Developer Intern",
+      duration: "Jan 2024 – Mar 2024",
+      description: "Developed full-stack applications using the MERN stack. Built REST APIs, designed MongoDB schemas, and created responsive React UIs. Collaborated in Agile teams using Git for version control.",
+      href: "https://ausbiz.com.au/",
+      logoUrl: "/Ausbiz.jpeg",
     },
   ];
 

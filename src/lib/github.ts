@@ -177,28 +177,28 @@ export async function fetchUserPullRequests(username: string, limit: number = 50
 // Fallback data in case API fails
 export const fallbackContributions: ProcessedContribution[] = [
   {
-    title: "feat(mem0): add complete mcp server with mem0 API integration",
-    description: "Added mem0 MCP integration to the Klavis AI ecosystem, contributing to tools that other developers actually use.",
-    repository: "Klavis-AI",
-    link: "https://github.com/Klavis-AI/klavis/pull/251",
+    title: "Hacktoberfest 2025 Contributions",
+    description: "Ranked in top 1,000 contributors globally. Made meaningful contributions to multiple open source projects during Hacktoberfest 2025.",
+    repository: "Open Source",
+    link: "https://github.com/Eshaan-byte",
     date: "2025",
     type: "feature",
     state: "merged"
   },
   {
-    title: "feat: add express.js support to CLI",
-    description: "Added express.js support to the billingsdk CLI, contributing to tools that other developers actually use.",
-    repository: "dodopayments",
-    link: "https://github.com/dodopayments/billingsdk/pull/103",
-    date: "2025",
+    title: "Full Stack Development Projects",
+    description: "Contributed to various web development projects using MERN stack, Next.js, and modern JavaScript frameworks.",
+    repository: "Various Projects",
+    link: "https://github.com/Eshaan-byte",
+    date: "2024",
     type: "feature",
     state: "merged"
   },
   {
-    title: "feat: interactive component playground",
-    description: "Added an interactive component playground to the Dodopayments billingsdk.",
-    repository: "dodopayments",
-    link: "https://github.com/dodopayments/billingsdk/pull/96",
+    title: "Blockchain & Web3 Development",
+    description: "Building decentralized applications and contributing to blockchain ecosystem projects.",
+    repository: "Web3 Projects",
+    link: "https://github.com/Eshaan-byte",
     date: "2025",
     type: "feature",
     state: "merged"

@@ -28,7 +28,7 @@ export default function OpenSourceContributionsCard() {
       try {
         setLoading(true)
         
-        const response = await fetch('/api/github-contributions?username=KartikLabhshetwar&limit=50')
+        const response = await fetch('/api/github-contributions?username=Eshaan-byte&limit=50')
         const data = await response.json()
         
         if (data.success && data.contributions.length > 0) {

@@ -208,11 +208,11 @@ export const MobileNavToggle = ({
 export const NavbarLogo = () => {
   return (
     <div className="transform transition-transform duration-400 hover:scale-105 active:scale-95">
-      <Link 
+      <Link
         href="/"
         className="text-lg sm:text-xl font-[family-name:var(--font-instrument-serif)] font-medium hover:opacity-80 hover:underline transition-opacity duration-200"
       >
-        Kartik
+        Eshaan
       </Link>
     </div>
   );

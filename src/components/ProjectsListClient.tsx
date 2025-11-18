@@ -29,7 +29,7 @@ export default function ProjectsListClient({ projects }: ProjectsListClientProps
                 <FadeIn delay={0.2} duration={0.5}>
                   <div>
                     <p className="text-neutral-600 dark:text-neutral-400 text-lg sm:text-xl md:text-2xl text-center max-w-3xl mx-auto leading-relaxed">
-                      A showcase of my work and side projects.
+                      Web apps, AI tools, and open source contributions that solve real problems.
                     </p>
                   </div>
                 </FadeIn>

@@ -1,18 +1,7 @@
 import { BlogPost } from '@/types/blog'
 
 export const blogs: BlogPost[] = [
-  {
-    id: 'ssh-server-guide',
-    title: 'How to SSH Into Your Server (The Right Way) A Beginner-Friendly Guide with Pro Tips',
-    readTime: '3 min read',
-    externalUrl: 'https://medium.com/@code_kartik/how-to-ssh-into-your-server-the-right-way-a-beginner-friendly-guide-with-pro-tips-cbd0e8855c9a'
-  },
-  {
-    id: 'rag',
-    title: 'What is RAG? Why you should learn it?',
-    readTime: '6 min read',
-    externalUrl: 'https://medium.com/@code_kartik/what-is-rag-why-you-should-learn-it-c9408f233086'
-  }
+  // Add your blog posts here
 ]
 
 export const getBlogById = (id: string): BlogPost | undefined => {

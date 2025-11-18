@@ -11,10 +11,10 @@ interface CallToActionProps {
 }
 
 export default function CallToAction({
-  profileImage = "/pfp.jpg",
+  profileImage = "/sukuna-jujutsu.png",
   profileAlt = "Profile",
-  linkText = "Book a Free Call",
-  linkUrl = "https://cal.com/kartik-labhshetwar/15min",
+  linkText = "Get in Touch",
+  linkUrl = "mailto:eshaangupta@gmail.com",
   preText = "If you've read this far, you might be interested in what I do."
 }: CallToActionProps) {
 
